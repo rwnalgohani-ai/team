@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Courses</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f2f6fc;
+    }
+    header {
+      background: #2563eb;
+      color: white;
+      padding: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    header img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 20px auto;
+    }
+   
+    .icon-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin: 30px 0;
+    }
+    .icon-buttons a {
+      text-decoration: none;
+    }
+    .icon-buttons div {
+      background: #2563eb;
+      color: white;
+      padding: 20px;
+      border-radius: 12px;
+      width: 120px;
+      height: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+    .icon-buttons div:hover {
+      transform: translateY(-5px);
+    }
+    .icon-buttons .faculty {
+      background: #04a0af; 
+    }
+    .icon-buttons span {
+      margin-top: 10px;
+      font-weight: bold;
+      text-align: center;
+    }
+    .search-area {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .search-area input,
+    .search-area select {
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 0.95rem;
+      flex: 1;
+    }
+    .course {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 15px;
+    }
+    .course h2 {
+      margin: 0 0 8px;
+      color: #2563eb;
+      font-size: 1.1rem;
+    }
+    .meta {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 8px;
+    }
+    .actions a {
+      display: inline-block;
+      margin-right: 8px;
+      padding: 6px 10px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.85rem;
+    }
+    .btn {
+      background: #2563eb;
+      color: white;
+    }
+    .link {
+      border: 1px solid #2563eb;
+      color: #2563eb;
+      background: white;
+    }
+    footer {
+      background: #fff;
+      border-top: 1px solid #eee;
+      text-align: center;
+      padding: 10px;
+      font-size: 0.85rem;
+      color: #555;
+    }
+   
+    section.faculty-table {
+      background: #e0f0ff;
+      border-left: 5px solid #2563eb;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 40px;
+    }
+    section.faculty-table h2 {
+      color: #2563eb;
+      margin-top: 0;
+    }
+    section.faculty-table table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+      background: white;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    section.faculty-table table th,
+    section.faculty-table table td {
+      padding: 8px;
+      text-align: left;
+    }
+    section.faculty-table table thead tr {
+      background: #2563eb;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGlAumK7TH7JzU1pvXoN5AI2mFDD24SLLkOw&s" alt="logo">
+  <h1>Student Courses Catalog</h1>
+</header>
+
+
+<div class="icon-buttons">
+  <a href="faculty.html">
+    <div class="faculty">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/teacher.png"/>
+      <span>Faculty</span>
+    </div>
+  </a>
+  <a href="course shcedule.html">
+    <div class="schedule">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/calendar.png"/>
+      <span>Course Schedule</span>
+    </div>
+  </a>
+</div>
+
+<main class="container">
+  <div class="search-area">
+    <input type="text" placeholder="Search for a course...">
+    <select>
+      <option value="">All Levels</option>
+      <option value="beginner">Beginner</option>
+      <option value="intermediate">Intermediate</option>
+      <option value="advanced">Advanced</option>
+    </select>
+  </div>
+
+  <div class="course">
+    <h2>Networks & Security</h2>
+    <div class="meta">Level: Intermediate • Progress: 40%</div>
+    <progress value="40" max="100"></progress>
+    <div class="actions">
+      <a href="network & security.html" class="btn">View Details</a>
+      <a href="#" class="link">Enroll</a>
+    </div>
+  </div>
+
+  <div class="course">
+    <h2>Introduction to Cybersecurity</h2>
+    <div class="meta">Level: Beginner • Duration: 6 weeks • Progress: 10%</div>
+    <progress value="10" max="100"></progress>
+    <div class="actions">
+      <a href="introducation CYB.html" class="btn">View Details</a>
+      <a href="#" class="link">Enroll</a>
+    </div>
+  </div>
+
+  <div class="course">
+    <h2>Encryption & Applications</h2>
+    <div class="meta">Level: Advanced • Duration: 10 weeks • Progress: 0%</div>
+    <progress value="0" max="100"></progress>
+    <div class="actions">
+      <a href="encrypiton.html" class="btn">View Details</a>
+      <a href="#" class="link">Enroll</a>
+    </div>
+  </div>
+
+  
+</main>
+
+<footer>
+  © 2025  الحقوق محفوظةجامعة طيبة
+</footer>
+
+</body>
+</html>
